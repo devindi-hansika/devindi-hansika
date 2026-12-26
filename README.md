@@ -1,16 +1,23 @@
-## Hi there 👋
+# Hi, I'm Devindi 👋
 
-<!--
-**devindi-hansika/devindi-hansika** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**Second-year Computing student at the University of Westminster (IIT, Sri Lanka)**
 
-Here are some ideas to get you started:
+### 🌸 About me
+- 🏗️ Interested in software architecture and backend development
+- 🔨 Building a sales rep tracking and order management system with my project team
+- 🌱 Currently learning Spring Boot and REST API design
+- 🎯 Looking for a software engineering internship for my third year
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### 🛠️ Tech stack
+![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
+![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
+![SQL](https://img.shields.io/badge/SQL-4479A1?style=for-the-badge)
+![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
+
+### 📌 Featured project
+**[Digital Recipe Book](https://github.com/devindi-hansika/digital-recipe-book)**: a Python command-line app to store, search and filter recipes
+
+### 🌐 Connect with me
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge)](https://www.linkedin.com/in/devindi-hansika-b0456b268/)
