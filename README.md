@@ -22,7 +22,7 @@
 **[Digital Recipe Book](https://github.com/devindi-hansika/digital-recipe-book)**: a Python command-line app to store, search and filter recipes
 
 ### 📊 GitHub stats
-![GitHub streak](https://streak-stats.demolab.com?user=devindi-hansika&theme=tokyonight&hide_border=true)
+![GitHub streak](https://streak-stats.demolab.com?user=devindi-hansika&theme=tokyonight&hide_border=true&v=2)
 
 ### 🌐 Connect with me
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge)](https://www.linkedin.com/in/devindi-hansika-b0456b268/)
