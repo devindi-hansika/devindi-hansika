@@ -15,10 +15,13 @@
 ![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
 ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
 ![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
+![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge)
 ![SQL](https://img.shields.io/badge/SQL-4479A1?style=for-the-badge)
 ![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
 
-### 📌 Featured project
+### 📌 Projects
+**[PULSE](https://github.com/kavigunarathna20-dot/PULSE)** (group project): a health and well-being website for UN Sustainable Development Goal 3, built by a team of four with HTML, CSS and JavaScript. I built the splash screen and the Action Impact Simulator, which turns healthy habits into a wellness score.
+
 **[Digital Recipe Book](https://github.com/devindi-hansika/digital-recipe-book)**: a Python command-line app to store, search and filter recipes
 
 ### 📊 GitHub stats
